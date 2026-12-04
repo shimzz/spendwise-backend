@@ -18,6 +18,8 @@ app.use("/api/transactions", transactionRoutes);
 const budgetRoutes = require("./routes/budgetRoutes");
 app.use("/api/budget", budgetRoutes);
 
+const goalRoutes = require("./routes/goalRoutes");
+app.use("/api/goals", goalRoutes);
 // Admin Routes
 const adminRoutes = require("./routes/adminRoutes");
 app.use("/api/admin", adminRoutes);
